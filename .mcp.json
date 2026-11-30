@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "markitdown": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "trsdn-markitdown-mcp"
+      ],
+      "env": {}
+    }
+  }
+}
