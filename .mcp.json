@@ -6,7 +6,10 @@
       "args": [
         "--from",
         "trsdn-markitdown-mcp[all]",
-        "markitdown-mcp"
+        "--with",
+        "pytesseract",
+        "python",
+        "scripts/markitdown_ocr_mcp.py"
       ],
       "env": {}
     }
