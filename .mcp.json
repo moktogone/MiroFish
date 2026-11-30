@@ -4,7 +4,9 @@
       "type": "stdio",
       "command": "uvx",
       "args": [
-        "trsdn-markitdown-mcp"
+        "--from",
+        "trsdn-markitdown-mcp[all]",
+        "markitdown-mcp"
       ],
       "env": {}
     }
